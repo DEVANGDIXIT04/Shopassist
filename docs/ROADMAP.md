@@ -6,9 +6,9 @@ Done:
 - [x] 03 Chat UI
 - [x] 04 Prompt rules vs code rules
 - [x] 05 Evaluate a prompt change
+- [x] 06 Order lookup tool
 
 Next:
-- [ ] 06 Order lookup tool
 - [ ] 07 Agent loop
 - [ ] 08 Escalation
 - [ ] 09 Safety: injection, PII, secrets

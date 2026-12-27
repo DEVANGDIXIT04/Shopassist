@@ -1,0 +1,14 @@
+{
+  "ORD-12345678": {
+    "item": "jacket",
+    "status": "delivered",
+    "delivered_days_ago": 20,
+    "customer_id": "CUS-1001"
+  },
+  "ORD-87654321": {
+    "item": "lamp",
+    "status": "delivered",
+    "delivered_days_ago": 45,
+    "customer_id": "CUS-1001"
+  }
+}

@@ -23,6 +23,6 @@ Orders later: `ORD-12345678`, `ORD-87654321`
 - [x] 03 Chat UI
 - [x] 04 Prompt rules vs code rules
 - [x] 05 Evaluation
-- [ ] 06 Order lookup tool
+- [x] 06 Order lookup tool
 - [ ] 07 Agent loop
 - [ ] 08 Escalation

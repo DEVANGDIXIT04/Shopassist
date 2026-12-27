@@ -38,8 +38,9 @@ Do them in order.
 | [03 Chat UI](docs/lessons/03-chat-ui.md) | Browser talks to our server, not to the model | `.\.venv\Scripts\python.exe -m uvicorn app:app --app-dir src --port 8000` |
 | [04 Prompt vs code rules](docs/lessons/04-prompt-vs-code-rules.md) | A prompt asks; code guarantees | `.\.venv\Scripts\python.exe src/rules.py` |
 | [05 Evaluate a prompt](docs/lessons/05-evaluate-prompt.md) | Score a prompt change on a test set | `.\.venv\Scripts\python.exe src/evaluate.py` |
+| [06 Order lookup tool](docs/lessons/06-order-lookup-tool.md) | Grok asks; our code looks up the order | `.\.venv\Scripts\python.exe src/tool_call.py` |
 
 Later lessons are listed in [docs/ROADMAP.md](docs/ROADMAP.md).
 
 ## Current status
-- Lessons 01 to 05 are ready to run
+- Lessons 01 to 06 are ready to run
