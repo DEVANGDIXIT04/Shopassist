@@ -5,9 +5,9 @@ Done:
 - [x] 02 Conversation
 - [x] 03 Chat UI
 - [x] 04 Prompt rules vs code rules
+- [x] 05 Evaluate a prompt change
 
 Next:
-- [ ] 05 Evaluate a prompt change
 - [ ] 06 Order lookup tool
 - [ ] 07 Agent loop
 - [ ] 08 Escalation

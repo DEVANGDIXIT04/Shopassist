@@ -1,6 +1,6 @@
 # ShopAssist Progress Log
 
-## Status: Lesson 04 in progress
+## Status: Lesson 05 ready
 
 ### Completed
 - 01 First request
@@ -8,6 +8,7 @@
 - 03 Chat UI
 - Tutorial README, setup notes, and lesson pages
 - 04 Prompt rules vs code rules
+- 05 Evaluate a prompt change
 
 ### Next
-05 Evaluate a prompt change
+06 Order lookup tool
