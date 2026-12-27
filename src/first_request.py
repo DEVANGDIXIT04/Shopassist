@@ -1,10 +1,7 @@
 """
-ShopAssist – first Grok request.
+ShopAssist – first request.
 
-Course mapping:
-  Claude messages.create  ->  Grok responses.create
-  stop_reason             ->  status
-  usage tokens            ->  usage.input_tokens / usage.output_tokens
+Lesson 01: send one question, then read the reply, status, and token usage.
 """
 
 import os
@@ -33,12 +30,11 @@ QUESTION = (
 
 response = client.responses.create(
     model=MODEL,
-    max_output_tokens=20,
+    max_output_tokens=300,
     store=False,
     input=QUESTION,
 )
 
-print(repr(response.output_text))
+print(response.output_text)
 print("status:", response.status)
-print("incomplete_details:", response.incomplete_details)
 print("usage:", response.usage.input_tokens, response.usage.output_tokens)

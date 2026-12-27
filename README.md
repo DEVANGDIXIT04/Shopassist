@@ -1,33 +1,43 @@
-# ShopAssist – Online Store Support Assistant
+# ShopAssist
 
-Step-by-step rebuild of the CCDV-F ShopAssist project, using **Grok** instead of Claude.
+A step-by-step tutorial: build a store support assistant from one API call to a chat app.
 
-## Goal
-A store support assistant that can:
+ShopAssist answers customer questions. Later lessons add order lookup, tools, and safety checks. The model does not look up store data by itself. Our code does that.
+
+This repo uses the Grok API. The same ideas apply to other model APIs.
+
+## What you will build
 - Look up orders
 - Check stock
 - Answer policy questions
 - Escalate when needed
 
 ## Setup
-```
+Full setup notes: [docs/SETUP.md](docs/SETUP.md)
+
+```powershell
+git clone https://github.com/DEVANGDIXIT04/Shopassist.git
+cd Shopassist
 python -m venv .venv
-.venv\Scripts\activate
-pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
 copy .env.example .env
 ```
+
 Put your key in `.env` after `XAI_API_KEY=`. Never commit `.env`.
 
-## Run
-```
-.\.venv\Scripts\python.exe src/first_request.py
-.\.venv\Scripts\python.exe src/conversation.py
-.\.venv\Scripts\python.exe -m uvicorn app:app --app-dir src --port 8000
-```
-Then open http://127.0.0.1:8000
+On Windows, call the venv Python directly. `activate` can fail if PowerShell blocks scripts.
+
+## Lessons
+
+Do them in order.
+
+| Lesson | What you learn | Run |
+| --- | --- | --- |
+| [01 First request](docs/lessons/01-first-request.md) | One API call, reply, status, tokens | `.\.venv\Scripts\python.exe src/first_request.py` |
+| [02 Conversation](docs/lessons/02-conversation.md) | The API has no memory; our `history` list does | `.\.venv\Scripts\python.exe src/conversation.py` |
+| [03 Chat UI](docs/lessons/03-chat-ui.md) | Browser talks to our server, not to the model | `.\.venv\Scripts\python.exe -m uvicorn app:app --app-dir src --port 8000` |
+
+Later lessons are listed in [docs/ROADMAP.md](docs/ROADMAP.md).
 
 ## Current status
-- First request works
-- Conversation exercise written
-- Chat UI written
-
+- Lessons 01 to 03 are ready to run

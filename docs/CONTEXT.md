@@ -2,19 +2,9 @@
 
 ## What this project is
 A customer support assistant for a fictional online store.
-The agent uses tools to look up real data (orders, stock, policies) instead of just chatting.
+The agent uses tools to look up real data instead of just chatting.
 
-The original course uses Claude. This rebuild uses **Grok**.
-
-## Course mapping
-| Claude / CCDV-F | This project |
-| --- | --- |
-| `ANTHROPIC_API_KEY` | `XAI_API_KEY` |
-| `anthropic` SDK | OpenAI SDK pointed at `https://api.grok.com/v1` |
-| `messages.create` | `responses.create` |
-| `stop_reason` | `status` (`completed` / `incomplete`) |
-| `max_tokens` | `max_output_tokens` |
-| `claude-sonnet-5-6` | `grok-4.3` |
+This repo is a public step-by-step tutorial.
 
 ## Domain
 Store: ShopAssist Demo Store
@@ -25,14 +15,14 @@ Orders later: `ORD-12345678`, `ORD-87654321`
 - API key only in `.env` as `XAI_API_KEY`
 - Keep tools small and well-described
 - Handle tool errors clearly
+- Never commit `.env`
 
 ## Progress
-- [x] Skeleton
-- [x] First request (ran: status completed)
-- [x] Conversation state
-- [x] Chat UI
-- [ ] System prompt
-- [ ] Order lookup tool
-- [ ] Agent loop
-- [ ] Escalation
-- [ ] Evaluation
+- [x] 01 First request
+- [x] 02 Conversation
+- [x] 03 Chat UI
+- [ ] 04 Prompt rules vs code rules
+- [ ] 05 Evaluation
+- [ ] 06 Order lookup tool
+- [ ] 07 Agent loop
+- [ ] 08 Escalation

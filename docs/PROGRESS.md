@@ -1,16 +1,12 @@
 # ShopAssist Progress Log
 
-## Status: Chat UI written
+## Status: Lessons 01-03 ready as a tutorial
 
 ### Completed
-- Project structure
-- Context switched from Claude to Grok
-- `src/first_request.py`
-- Ran successfully: `status: completed`, usage `222 309`
-
-- Conversation exercise: `src/conversation.py`
-
-- Chat UI: `src/app.py`, `src/static/index.html`
+- 01 First request
+- 02 Conversation
+- 03 Chat UI
+- Tutorial README, setup notes, and lesson pages
 
 ### Next
-Run uvicorn and chat at http://127.0.0.1:8000
+04 Prompt rules vs code rules
