@@ -21,7 +21,7 @@ Orders later: `ORD-12345678`, `ORD-87654321`
 - [x] 01 First request
 - [x] 02 Conversation
 - [x] 03 Chat UI
-- [ ] 04 Prompt rules vs code rules
+- [x] 04 Prompt rules vs code rules
 - [ ] 05 Evaluation
 - [ ] 06 Order lookup tool
 - [ ] 07 Agent loop

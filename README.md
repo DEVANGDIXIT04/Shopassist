@@ -36,8 +36,9 @@ Do them in order.
 | [01 First request](docs/lessons/01-first-request.md) | One API call, reply, status, tokens | `.\.venv\Scripts\python.exe src/first_request.py` |
 | [02 Conversation](docs/lessons/02-conversation.md) | The API has no memory; our `history` list does | `.\.venv\Scripts\python.exe src/conversation.py` |
 | [03 Chat UI](docs/lessons/03-chat-ui.md) | Browser talks to our server, not to the model | `.\.venv\Scripts\python.exe -m uvicorn app:app --app-dir src --port 8000` |
+| [04 Prompt vs code rules](docs/lessons/04-prompt-vs-code-rules.md) | A prompt asks; code guarantees | `.\.venv\Scripts\python.exe src/rules.py` |
 
 Later lessons are listed in [docs/ROADMAP.md](docs/ROADMAP.md).
 
 ## Current status
-- Lessons 01 to 03 are ready to run
+- Lessons 01 to 04 are ready to run
